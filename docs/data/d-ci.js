@@ -1,0 +1,1 @@
+window.shards["ci"]={"ciapron":[[10249770,"Ciapron",210,24.25625,73.10206]],"cinnamara":[[1273883,"Cinnamara",450,26.71667,94.23333]],"cintalapalle":[[11273242,"Cintalapalle",100,14.72415,78.00063]],"civillines":[[8128763,"Civil Lines",815,28.68045,77.22633]],"ciwalikhet":[[10809168,"Ciwali Khet",550,29.3758,79.452]]};

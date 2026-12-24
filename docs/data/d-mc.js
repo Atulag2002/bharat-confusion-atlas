@@ -1,0 +1,1 @@
+window.shards["mc"]={"mccablock":[[6692935,"MCC A Block",273,14.46286,75.91063]],"mclayout":[[6691817,"M.C.Layout",69,12.97794,77.53903]],"mcleodganj":[[1264627,"Mcleodganj",38,32.23963,76.32545,[["McLeod Ganj",0]]]]};

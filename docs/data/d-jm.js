@@ -1,0 +1,1 @@
+window.shards["jm"]={"jmagarhiyankakhera":[[7004817,"Jmagarhiyan ka Khera",480,24.8167,79.12023]],"jmarvihira":[[10690785,"Jmarvihira",111,20.53351,75.47561]],"jmelia":[[10530497,"Jmelia",463,27.17238,79.221]],"jmuaon":[[10818892,"Jmuaon",640,26.18724,84.11332]]};

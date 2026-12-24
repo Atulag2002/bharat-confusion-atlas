@@ -1,0 +1,1 @@
+window.shards["zh"]={"zhaidabadkherli":[[10349990,"Zhaidabad Kherli",752,28.22664,77.50124]],"zhekiya":[[8432307,"Zhekiya",7,25.92996,94.48988]],"zhobumai":[[11789321,"Zhobumai",110,25.46943,94.37063]],"zhor":[[10670440,"Zhor",549,33.36245,75.35134]],"zhumkiri":[[1252674,"Zhumkiri",18,25.88112,94.86265]]};

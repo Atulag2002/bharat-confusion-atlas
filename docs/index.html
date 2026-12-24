@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f9f8f2" />
+    <meta
+      name="description"
+      content="Find Indian towns and villages that share a name. Explore the geography of place names and compare locations across India."
+    />
+    <title>Bharat Confusion Atlas</title>
+    <link rel="icon" href="logo.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="data/atlas.js"></script>
+    <script defer src="engine.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a href="#explore" class="brand"
+          ><img src="logo.svg" width="42" height="42" alt="" />Bharat Confusion
+          Atlas</a
+        >
+        <nav aria-label="Main">
+          <a href="#explore">Explore</a><a href="#patterns">Patterns</a
+          ><a href="#records">Records</a><a href="#compare">Compare</a>
+        </nav>
+        <button id="info">
+          <span aria-hidden="true">ⓘ</span> <span>About the </span>data
+        </button>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <p>Loading the atlas… If this message stays here, check that the full
+        <strong>docs</strong> folder is available and JavaScript is enabled.</p>
+    </main>
+    <footer>
+      <div class="wrap">
+        <strong>Developed by Atul Agarwal</strong
+        ><span
+          >Data adapted from <a href="https://www.geonames.org/">GeoNames</a> ·
+          <a href="https://creativecommons.org/licenses/by/4.0/"
+            >CC BY 4.0</a
+          ></span
+        ><button data-act="about">Methodology &amp; credits</button>
+      </div>
+    </footer>
+    <dialog id="modal" aria-label="Atlas details"></dialog>
+    <div role="status" id="notice"></div>
+  </body>
+</html>

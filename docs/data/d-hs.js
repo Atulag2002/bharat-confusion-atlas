@@ -1,0 +1,1 @@
+window.shards["hs"]={"hsrclub":[[6695461,"HSR Club",69,12.90931,77.64296]],"hsrlayoutbdacomplex":[[6620394,"H .S .R Layout B .D .A Complex",69,12.91426,77.63742]],"hssavaviletipadu":[[10789640,"Hssavaviletipadu",6,14.41746,80.0257]]};

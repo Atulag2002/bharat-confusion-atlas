@@ -1,0 +1,1 @@
+window.shards["sc"]={"scandanavianalliancemissionsettlement":[[10578607,"Scandanavian Alliance Mission Settlement",184,21.43605,74.07265]],"scheli":[[10260942,"Scheli",544,29.61581,77.92926]],"schoolpalem":[[10787164,"Schoolpalem",471,18.51617,83.93969]],"scottpeta":[[10787399,"Scottpeta",471,18.65091,83.94494]]};

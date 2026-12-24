@@ -1,0 +1,1 @@
+window.shards["wy"]={"wynberg":[[10322805,"Wynberg",447,30.44565,78.09141]],"wyndhamganj":[[1252826,"Wyndhamganj",103,24.25505,83.39387,[["Wyndhamganj",0],["Mundi Semar",0]]]],"wyra":[[12519628,"Wyra",45,17.19145,80.35616]]};

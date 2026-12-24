@@ -1,0 +1,1 @@
+window.shards["vs"]={"vskvalasaidedindigul":[[1278839,"V.S.K.Valasai de Dindigul",185,10.31519,78.13934]],"vskvalasaidindiguldist":[[8948694,"V.S.K.Valasai (Dindigul-Dist.)",185,10.31549,78.15141,[["V.S.K.Valasai (Dindigul-Dist.)",1]]]]};

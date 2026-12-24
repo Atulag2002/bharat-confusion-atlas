@@ -1,0 +1,4 @@
+* text=auto
+docs/data/*.js text eol=lf linguist-generated=true
+*.png binary
+*.ttf binary

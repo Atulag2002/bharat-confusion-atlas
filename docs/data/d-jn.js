@@ -1,0 +1,1 @@
+window.shards["jn"]={"jnamipur":[[10620448,"Jnamipur",552,26.5303,82.63102]],"jnanamambapuram":[[11422428,"Jnanamambapuram",44,13.77199,79.7186,[["Jnānamāmbapuram",0],["Jnanammakhandrika",0]]]],"jnarayilkonam":[[11487207,"Jnarayilkonam",217,8.80012,76.80935]],"jnekkad":[[11487258,"Jnekkad",217,8.75253,76.77285]]};

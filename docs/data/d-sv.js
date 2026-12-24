@@ -1,0 +1,1 @@
+window.shards["sv"]={"svabapadar":[[10775228,"Svabapadar",361,19.49306,83.12981]],"svalparahalli":[[10851412,"Svalparahalli",93,13.53861,77.02177]],"svarnamambapuram":[[11424142,"Svarnamambapuram",44,13.72771,79.79122]]};

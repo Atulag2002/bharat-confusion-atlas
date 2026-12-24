@@ -1,0 +1,1 @@
+window.shards["ce"]={"centralgovernmentquarters":[[6695460,"Central Government Quarters",275,12.91552,77.65248]],"centralsilkboardhosurroad":[[6620393,"Central Silk Board Hosur Road",69,12.91694,77.6218]]};

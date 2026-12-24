@@ -1,0 +1,1 @@
+window.shards["dv"]={"dvarakapuram":[[11422128,"Dvarakapuram",226,13.21488,79.47407],[11423930,"Dvarakapuram",44,13.91116,79.79506]],"dvarakapuri":[[11032298,"Dvarakapuri",10,16.46861,79.36765]],"dvarankunte":[[10884561,"Dvarankunte",93,14.00676,76.86194]],"dvayamdhari":[[10529549,"Dvayamdhari",358,19.29194,78.70912]],"dvgroad":[[6692898,"DVG Road",69,12.94396,77.57105]]};

@@ -1,0 +1,1 @@
+window.shards["bn"]={"bnagavathikshetram":[[10930071,"Bnagavathi Kshetram",147,10.97836,75.97626]],"bnawajpur":[[10569118,"Bnawajpur",30,26.81677,81.46558]],"bnuna":[[10818926,"Bnuna",640,26.16703,84.14986]]};

@@ -1,0 +1,1 @@
+window.shards["nr"]={"nring":[[1261159,"Nring",73,27.54746,96.10301]],"nrupathungard":[[6695244,"Nrupathunga Rd",69,12.97062,77.58695]],"nrusinghprasad":[[11721019,"Nrusinghprasad",547,20.38709,85.04335]]};

@@ -1,0 +1,1 @@
+window.shards["ii"]={"iiiurukottapeta":[[1269785,"Iiiuru Kottapeta",230,15.27741,78.25736,[["Iiiūru Kottapeta",0],["Iliūru Kottapeta",0]]]],"iina":[[10749582,"Iina",638,28.4775,78.01753]],"iinsatola":[[10695127,"Iinsatola",479,22.58355,80.55168]],"iira":[[10584108,"Iira",292,27.47658,81.91595]],"iiwannagar":[[10197761,"Iiwannagar",333,26.05121,76.97429]]};
